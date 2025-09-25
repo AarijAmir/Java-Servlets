@@ -1,0 +1,1 @@
+<p align="center"> It is the best platform for learning Core-Computing Skills. <%= new java.util.Date() %> </p>
